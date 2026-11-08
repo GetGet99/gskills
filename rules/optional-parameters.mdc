@@ -1,0 +1,9 @@
+---
+alwaysApply: true
+---
+
+Avoid having an optional parameter unless you really have a good reason. Someone in the future can forget to update or specify the optional parameters.
+
+Do not add optional parameters if it's just easier for tests. I see that many times they are forgot to be provided in production code, causing unintended effects.
+
+If impact of forgetting to provide optional parameter is high (incorrect business logic, reporting wrong values, etc.), best to not make them optional and update all callers instead.

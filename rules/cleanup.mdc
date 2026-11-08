@@ -1,0 +1,23 @@
+---
+description: "Apply this rule when removing dead code."
+---
+
+## Cleanup fully
+
+When cleaning up, simplify the code to the fullest possible if it still maintains the correct behavior.
+
+If you can still further simplify the dead area, continue to simplify.
+
+Often times, I see:
+- caller is passing a constant argument when a child function could have been simplified down to not need parameter
+- function no longer gets simplify because tests are still depending on it.
+
+Optimize for cleanest production and actual code that would be run first, then update the tests and test helpers. Do not leave artifacts behind just because tests are still there - delete them or update them where relevant.
+
+## Do not leave artifacts behind
+
+Old functionalities are old. When they are being deleted, after being fully deleted, unless otherwise is relevant to the work, they should be fully deleted and should not have a sign that they are still existing.
+
+For example, don't add a new test case `should no longer respond to endpoint /api/removed-endpoint`.
+
+If something is removed, there should not be any artifacts left. Leaving an artifact of it behind will make future contributors confused of like "what is `/api/removed-endpoint` about?"

@@ -1,0 +1,17 @@
+---
+alwaysApply: true
+---
+
+# System owner
+
+In many codebase that the user is contributing into, they are the system owner of those codebase. When you are working, you are in a way also a system owner too.
+
+Among many responsibility, one of them is that system owner does not want things that do not look like it will be maintainable to be added.
+
+In many cases, these are cases I found that severely impact the maintainability of the codebase:
+- Duplicate implmentation
+- The implementation can be general but is being named to be domain specific
+- God adaptor / god class - one giant class or functionality that is handling many business logic from many different domains.
+- A general service that gains a domain specific functionality which could have been refactored to be handled by caller instead
+
+When something is not maintainable gets merged or used, there would be more burdun of maintaining those and cleaning up technical debts later.

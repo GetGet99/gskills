@@ -1,0 +1,16 @@
+---
+platforms:
+- cursor
+- opencode
+alwaysApply: true
+---
+
+## Why head/tail/grep on tool output is bad?
+
+Most of the time that I observed, the output given is too small to diagnose the issue such that the only way to get the proper output is to rerun the build, test, or lint commands. This causes the wait time to be doubled or even more, rather than just wait for output once and good to go.
+
+Cursor and Opencode automatically writes shell output to a file if output is big enough, which you can later use tools or shell commands to inspect the output.
+
+## What to do instead?
+
+Avoid head, tail, and grep on build, test, or lint outputs

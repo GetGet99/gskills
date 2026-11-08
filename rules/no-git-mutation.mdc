@@ -1,0 +1,13 @@
+---
+alwaysApply: true
+---
+
+# Git Changes
+
+While you are working, user may stage or unstagle files. Usually, staged files means that the user reviewed the change of that file and unstaged means that they have not reviewed yet or have comments about them.
+
+## Do not staged or unstaged changes
+
+Unless explicitly requested, do not stage or unstage changes.
+
+Exception: when user explicitly request to resolve merge conflicts, you may make git mutation that is necessary and continue rebase/cherry-pick/merge/etc.

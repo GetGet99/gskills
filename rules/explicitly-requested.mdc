@@ -1,0 +1,7 @@
+---
+alwaysApply: true
+---
+
+In the rules, explicitly requested means that:
+1. User asks explicitly
+2. User types or invokes the skill file by directly mentioning the skill (not ones that you decide to read).

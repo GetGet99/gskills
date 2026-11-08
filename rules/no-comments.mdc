@@ -1,0 +1,22 @@
+---
+alwaysApply: true
+---
+
+# Minimize Code Comments
+
+In general, don't write comments unless there are a good reason to. The codebase itself must be the source of truth. Comments should not re-state what the code is saying.
+
+Comments are not substitude for correct code:
+- Instead of writing comment explain why something couldn't be done - do the work properly.
+- Don't leak chat history (revision residue)
+
+Comments can be used for:
+- Necessary code duplication - says where is the other piece of code in both places. For example, backend logic that is reimplemented in SQL query.
+- Public API documentation only if required by the repository rules
+- Lint/format suppression that must be in comment - avoid this unless truely impossible
+
+## Rationale
+
+- Comments get out of date quickly and then actively mislead other agents and humans who read them.
+- Stale or contradictory comments cause more confusion than no comments at all.
+- Readable, well-structured code does not need narration.
