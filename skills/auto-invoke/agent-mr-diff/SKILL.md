@@ -1,5 +1,5 @@
 ---
-name: agents-mr-diff
+name: agent-mr-diff
 description: Use this skill before invoking mr-diff command in any workflow
 ---
 
