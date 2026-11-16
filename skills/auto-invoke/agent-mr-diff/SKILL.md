@@ -1,6 +1,6 @@
 ---
 name: agent-mr-diff
-description: Use this skill before invoking mr-diff command in any workflow
+description: Use this skill before invoking mr-diff command in any workflow or if other skill mentioned mr-diff CLI
 ---
 
 `mr-diff` provides the GitLab diff style on a merge request. It factors in Git untracked changes, staged changes, and any commits that are not part of merge base.
