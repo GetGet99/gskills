@@ -2,6 +2,8 @@
 name: context-mr
 description: Use the skill only when user invoke context-mr directly
 disable-model-invocation: true
+tags:
+- mr-diff
 ---
 
 Gather MR context with `mr-diff` CLI (see also `agents-mr-diff` skill) and use the context gathered to help with user instruction after.
