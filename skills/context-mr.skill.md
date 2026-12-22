@@ -6,7 +6,7 @@ tags:
 - mr-diff
 ---
 
-Gather MR context with `mr-diff` CLI (see also `agents-mr-diff` skill) and use the context gathered to help with user instruction after.
+Gather MR context with `mr-diff` CLI (see also `agent-mr-diff` skill) and use the context gathered to help with user instruction after.
 
 1. Gathers the list of files changed
 2. Infer which files in the diff may be relevant to the user, read their diffs.
