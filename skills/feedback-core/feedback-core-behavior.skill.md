@@ -1,4 +1,5 @@
 ---
+name: feedback-core-behavior
 description: Core behavior review
 disable-model-invocation: true
 ---
@@ -28,6 +29,7 @@ For every finding:
 - Explain its impact.
 - Reference the relevant code.
 - Suggest a concrete fix when possible.
+- additional points to include in the finding can be found in skill `feedback-core-meta`
 
 Guidelines:
 - Review the broader execution context, not just the diff.

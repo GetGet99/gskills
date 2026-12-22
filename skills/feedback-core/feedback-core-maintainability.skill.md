@@ -1,4 +1,5 @@
 ---
+name: feedback-core-maintainability
 description: Maintainability review direction
 disable-model-invocation: true
 ---

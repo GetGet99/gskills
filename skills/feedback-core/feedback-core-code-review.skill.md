@@ -1,4 +1,5 @@
 ---
+name: feedback-core-code-review
 description: Code review is not just about finding bugs. There are many aspects to it.
 disable-model-invocation: true
 ---

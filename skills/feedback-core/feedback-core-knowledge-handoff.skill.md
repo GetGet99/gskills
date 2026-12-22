@@ -1,4 +1,5 @@
 ---
+name: feedback-core-knowledge-handoff
 description: Knowledge handoff
 disable-model-invocation: true
 ---
