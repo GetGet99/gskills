@@ -13,12 +13,15 @@ First, inspect relevant existing implementations and identify the conventions ac
 Then compare the PR against those conventions.
 
 Look specifically for:
+- Violation of code standard guideline (AGENTS.md, Cursor rules, etc.)
 - Inconsistent architectural patterns.
 - Different approaches to solving problems that already have established solutions.
 - Inconsistent error handling.
-- Inconsistent dependency injection.
 - Naming and directory-structure inconsistencies.
 - Duplicated utilities or abstractions.
+
+When relevant to codebase, also look for:
+- Inconsistent dependency injection.
 - Violations of module boundaries.
 - Inconsistent testing patterns.
 
