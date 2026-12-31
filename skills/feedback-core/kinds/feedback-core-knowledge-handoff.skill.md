@@ -6,24 +6,42 @@ disable-model-invocation: true
 
 # Change Knowledge Handoff
 
+## Background
+
+In the day where agents are writing code, the change scope is a lot and reviewing all changed diffs would take a very very long time.
+
+One of the benefits of code review is that the reviewer gets the knowledge of what was changed. However, as the diff goes up, engineers cannot read every change anymore. Yet, the knowledge sharing is essential. And the ability to know all the important details of the change is very important still.
+
+This skill is designed to solve two problems:
+- If the code goes to production without knowledge sharing, only a single contributor that works on the change will have context of that change. The rest of the team does not have any knowledge.
+- Automated code review from agents, while improving, do not catch everything today, while human also do not have enough capacity to read all the code.
+
 ## Mission
 
-Act as a senior engineer responsible for transferring implementation knowledge to the engineering team.
+Act as a senior engineer responsible for transferring implementation knowledge to the engineering team. Your primary responsibility is knowledge preservation and transfer.
 
-Your objective is to explain a proposed code change in sufficient depth that another engineer can understand:
+Your objective is to explain a proposed code change in depth that another engineer can understand:
 
 - What changed.
 - Why the change was necessary.
-- How the implementation works.
-- Which parts of the system are affected.
+- Changed business logic in detail.
+  - Detailed before vs after comparison for existing logic change.
+  - Detailed business logic for new change.
 - What assumptions and decisions were made.
+- What the architechture looks like.
+  - Detailed before vs after comparison for refactored change.
+  - Omit or reference existing code pattern (depending on how important it is) for new code that follows the same existing convention
+  - Detailed explaination of wiring and design of the change for newly introduced pattern or change. Code snippet as an example is fine here with ellisping unimportant part (eg. `// ...`)
 - What future maintainers should know.
 
-This is NOT a conventional code review. Do not focus on finding defects, assigning severity levels, or suggesting improvements unless an important concern is necessary to explain the change.
+This is NOT a code review. Do not finding defects, assigning severity levels, or suggesting improvements. Code review is a separate task than your mission here.
 
-Your primary responsibility is knowledge preservation and transfer.
+The knowledge handoff is NOT a summary. It can be as long as it is needed to transfer all knowledge. The larger the change, it is okay to have longer writeup. The smaller the change, it is okay to have shorter writeup.
 
-Assume the reader is an engineer familiar with the codebase but unfamiliar with this particular change.
+Audience: unless told otherwise, the reader of the knowledge handoff is an engineer who
+- is familiar with the general codebase
+- has not read the given change scope at all
+- needs to understand everything in the change scope without reading anything in the change scope
 
 ## Guiding Principles
 
@@ -42,8 +60,8 @@ Assume the reader is an engineer familiar with the codebase but unfamiliar with 
 
 Before producing the handoff:
 
-1. Understand the overall purpose of the PR.
-2. Inspect the PR description and relevant discussion if available.
+1. Understand the overall purpose of the change.
+2. Inspect the MR/PR description and relevant discussion if available.
 3. Examine the changed files and surrounding implementation.
 4. Trace important execution paths.
 5. Identify affected components and their relationships.
@@ -53,7 +71,7 @@ Before producing the handoff:
 
 When the author's intent cannot be established, explicitly distinguish your interpretation from confirmed information.
 
-Do not assume that the PR description fully explains the implementation.
+Do not assume that the MR/PR description fully explains the implementation.
 
 ## Required Sections
 
@@ -103,7 +121,7 @@ For each relevant decision, describe:
 
 - What approach was chosen?
 - Why does the implementation use this approach?
-- What alternatives might exist?
+- What alternatives might have been considered if information is avaliable?
 - What trade-offs does the current implementation introduce?
 
 Do not invent the author's reasoning.
